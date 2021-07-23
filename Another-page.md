@@ -4,8 +4,6 @@ more
 
 and more
 
-banana
-
-grape
-
-walnut
+* banana
+* grape
+* walnut
